@@ -1,0 +1,10 @@
+{
+"type": "FeatureCollection",
+"name": "waypoints",
+"features": [
+{ "type": "Feature", "properties": { "name": "Radwegweiser an der Kreuzung Hohenhameln–Bodenburg", "sym": "Picnic Area" }, "geometry": { "type": "Point", "coordinates": [ 11.082067, 53.137123 ] } },
+{ "type": "Feature", "properties": { "name": "Skywalk Burgberg Arneburg – Blick auf die Elbe", "sym": "Flag, Blue" }, "geometry": { "type": "Point", "coordinates": [ 12.007891, 52.673917 ] } },
+{ "type": "Feature", "properties": { "name": "Fähre Rogätz", "sym": "Picnic Area" }, "geometry": { "type": "Point", "coordinates": [ 11.771382, 52.312422 ] } },
+{ "type": "Feature", "properties": { "name": "Kiessee Liebersee", "sym": "Flag, Blue" }, "geometry": { "type": "Point", "coordinates": [ 13.190588, 51.457398 ] } }
+]
+}
